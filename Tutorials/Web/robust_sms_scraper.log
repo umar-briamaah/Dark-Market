@@ -1,0 +1,26 @@
+2025-08-18 09:21:35,365 - INFO - Using lxml parser (fast)
+2025-08-18 09:21:40,400 - WARNING - Connection test failed for https://www.receive-sms-online.com: HTTPSConnectionPool(host='www.receive-sms-online.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001E1902470E0>, 'Connection to www.receive-sms-online.com timed out. (connect timeout=5)'))
+2025-08-18 09:21:43,032 - INFO - Attempting to fetch: https://sms-online.co
+2025-08-18 09:21:45,258 - INFO - Successfully fetched https://sms-online.co
+2025-08-18 09:21:46,920 - INFO - Attempting to fetch: https://receive-sms.com
+2025-08-18 09:21:48,953 - INFO - Successfully fetched https://receive-sms.com
+2025-08-18 09:21:51,406 - WARNING - Connection test failed for https://receive-sms-now.com: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-08-18 09:21:51,772 - INFO - Testing available SMS receiving sites...
+2025-08-18 09:21:51,774 - INFO - Testing site: receive-sms-online.com
+2025-08-18 09:21:56,787 - WARNING - Connection test failed for https://www.receive-sms-online.com: HTTPSConnectionPool(host='www.receive-sms-online.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001E19033EAD0>, 'Connection to www.receive-sms-online.com timed out. (connect timeout=5)'))
+2025-08-18 09:21:56,796 - INFO - Testing site: sms-online.co
+2025-08-18 09:21:59,502 - INFO - Attempting to fetch: https://sms-online.co
+2025-08-18 09:22:00,252 - INFO - Successfully fetched https://sms-online.co
+2025-08-18 09:22:00,256 - INFO - Scraping messages from: https://sms-online.co/receive-free-sms/1
+2025-08-18 09:22:00,256 - INFO - Attempting to fetch: https://sms-online.co/receive-free-sms/1
+2025-08-18 09:22:00,585 - WARNING - Attempt 1 failed for https://sms-online.co/receive-free-sms/1: 404 Client Error: Not Found for url: https://sms-online.co/receive-free-sms/1
+2025-08-18 09:22:01,586 - INFO - Waiting 2 seconds before retry 2
+2025-08-18 09:22:03,586 - INFO - Attempting to fetch: https://sms-online.co/receive-free-sms/1
+2025-08-18 09:22:03,917 - WARNING - Attempt 2 failed for https://sms-online.co/receive-free-sms/1: 404 Client Error: Not Found for url: https://sms-online.co/receive-free-sms/1
+2025-08-18 09:22:04,918 - INFO - Waiting 4 seconds before retry 3
+2025-08-18 09:22:08,919 - INFO - Attempting to fetch: https://sms-online.co/receive-free-sms/1
+2025-08-18 09:22:09,240 - WARNING - Attempt 3 failed for https://sms-online.co/receive-free-sms/1: 404 Client Error: Not Found for url: https://sms-online.co/receive-free-sms/1
+2025-08-18 09:22:09,254 - ERROR - Failed to fetch https://sms-online.co/receive-free-sms/1 after 3 attempts
+2025-08-18 09:22:09,255 - WARNING - Failed to fetch messages, returning demo data
+2025-08-18 09:22:09,256 - INFO - Returning demo messages for testing purposes
+2025-08-18 09:22:09,280 - INFO - Saved 2 messages to robust_sms_messages_20250818_092209.json

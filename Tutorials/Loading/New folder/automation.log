@@ -1,0 +1,11 @@
+2025-08-17 18:49:04,920 - INFO - Starting prepaid card automation
+2025-08-17 18:49:15,471 - INFO - Chrome driver initialized successfully
+2025-08-17 18:49:15,491 - INFO - Starting fund loading process for amount: $50.0
+2025-08-17 18:49:15,493 - INFO - Navigating to: https://netspend.com/add-funds
+2025-08-17 18:49:40,603 - ERROR - Element not found within 5 seconds: name=cc_num
+2025-08-17 18:49:45,835 - ERROR - Element not found within 5 seconds: id=cc_num
+2025-08-17 18:49:50,979 - ERROR - Element not found within 5 seconds: css selector=[name="cc_num"]
+2025-08-17 18:49:56,136 - ERROR - Element not found within 5 seconds: css selector=#cc_num
+2025-08-17 18:49:56,144 - ERROR - Field not found: cc_num
+2025-08-17 18:49:56,144 - ERROR - Automation failed
+2025-08-17 18:49:58,991 - INFO - Browser closed successfully

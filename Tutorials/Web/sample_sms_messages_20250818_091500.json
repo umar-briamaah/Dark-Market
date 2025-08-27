@@ -1,0 +1,42 @@
+[
+  {
+    "sender": "+1234567890",
+    "content": "Your verification code is 123456. Please enter this code to verify your account.",
+    "timestamp": "2024-01-15 14:30:00",
+    "message_id": "msg_001",
+    "type": "verification",
+    "scraped_at": "2025-08-18T09:15:00.901683"
+  },
+  {
+    "sender": "+1987654321",
+    "content": "Welcome to our service! Your account has been successfully created.",
+    "timestamp": "2024-01-15 14:25:00",
+    "message_id": "msg_002",
+    "type": "welcome",
+    "scraped_at": "2025-08-18T09:15:00.901724"
+  },
+  {
+    "sender": "+1555123456",
+    "content": "Your order #12345 has been shipped and will arrive in 2-3 business days.",
+    "timestamp": "2024-01-15 14:20:00",
+    "message_id": "msg_003",
+    "type": "shipping",
+    "scraped_at": "2025-08-18T09:15:00.901729"
+  },
+  {
+    "sender": "+1444567890",
+    "content": "Security alert: New login detected from London, UK. If this was you, no action needed.",
+    "timestamp": "2024-01-15 14:15:00",
+    "message_id": "msg_004",
+    "type": "security",
+    "scraped_at": "2025-08-18T09:15:00.901733"
+  },
+  {
+    "sender": "+1666789012",
+    "content": "Your monthly bill of $29.99 has been processed. Thank you for your business!",
+    "timestamp": "2024-01-15 14:10:00",
+    "message_id": "msg_005",
+    "type": "billing",
+    "scraped_at": "2025-08-18T09:15:00.901736"
+  }
+]

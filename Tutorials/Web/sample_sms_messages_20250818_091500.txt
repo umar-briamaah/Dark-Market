@@ -1,0 +1,35 @@
+--- Message 1 ---
+From: +1234567890
+Content: Your verification code is 123456. Please enter this code to verify your account.
+Time: 2024-01-15 14:30:00
+Type: verification
+ID: msg_001
+
+--- Message 2 ---
+From: +1987654321
+Content: Welcome to our service! Your account has been successfully created.
+Time: 2024-01-15 14:25:00
+Type: welcome
+ID: msg_002
+
+--- Message 3 ---
+From: +1555123456
+Content: Your order #12345 has been shipped and will arrive in 2-3 business days.
+Time: 2024-01-15 14:20:00
+Type: shipping
+ID: msg_003
+
+--- Message 4 ---
+From: +1444567890
+Content: Security alert: New login detected from London, UK. If this was you, no action needed.
+Time: 2024-01-15 14:15:00
+Type: security
+ID: msg_004
+
+--- Message 5 ---
+From: +1666789012
+Content: Your monthly bill of $29.99 has been processed. Thank you for your business!
+Time: 2024-01-15 14:10:00
+Type: billing
+ID: msg_005
+

@@ -1,0 +1,18 @@
+[
+  {
+    "sender": "+1234567890",
+    "content": "Your verification code is 123456. Please enter this code to verify your account.",
+    "timestamp": "2025-08-18 09:22:09",
+    "message_id": "demo_001",
+    "scraped_at": "2025-08-18T09:22:09.258273",
+    "note": "Demo message - actual scraping failed"
+  },
+  {
+    "sender": "+1987654321",
+    "content": "Welcome to our service! Your account has been successfully created.",
+    "timestamp": "2025-08-18 09:22:09",
+    "message_id": "demo_002",
+    "scraped_at": "2025-08-18T09:22:09.258313",
+    "note": "Demo message - actual scraping failed"
+  }
+]
